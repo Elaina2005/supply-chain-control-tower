@@ -1,0 +1,5 @@
+Supplier,Total_Transactions,Total_Procurement_Value,Average_Quality_Score,Average_Delivery_Delay,On_Time_Delivery_Rate,Average_Lead_Time,Quality_Performance,Delivery_Performance,Average_Unit_Cost,Cost_Performance,Service_Performance,QCDS_Score,Supplier_Status,Risk_Flags,Recommended_Alternate
+Supplier A,1477,140942574.96,90.02,1.47,38.05,8.43,90.02,38.05,4893.76,100.0,55.34,71.72,Approved,Low OTD,Supplier D
+Supplier D,1516,151708507.8,89.71,1.39,39.84,8.42,89.71,39.84,5161.15,26.81,100.0,60.57,Watchlist,Low OTD,Supplier A
+Supplier B,1444,145596008.8,90.11,1.56,35.18,8.54,90.11,35.18,5107.47,41.5,0.0,47.96,High Risk,Low OTD,Supplier A
+Supplier C,1411,143599650.03,89.89,1.51,37.63,8.49,89.89,37.63,5259.09,0.0,28.07,42.47,High Risk,Low OTD,Supplier A

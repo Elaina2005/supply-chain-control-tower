@@ -1,0 +1,241 @@
+Date,Product_ID,Product_Name,Forecast_Demand,Selected_Model
+2026-01-01,P001,Bearing,59.95,Holt-Winters
+2026-01-02,P001,Bearing,57.41,Holt-Winters
+2026-01-03,P001,Bearing,58.04,Holt-Winters
+2026-01-04,P001,Bearing,59.59,Holt-Winters
+2026-01-05,P001,Bearing,56.67,Holt-Winters
+2026-01-06,P001,Bearing,58.75,Holt-Winters
+2026-01-07,P001,Bearing,57.05,Holt-Winters
+2026-01-08,P001,Bearing,60.93,Holt-Winters
+2026-01-09,P001,Bearing,59.97,Holt-Winters
+2026-01-10,P001,Bearing,57.97,Holt-Winters
+2026-01-11,P001,Bearing,59.09,Holt-Winters
+2026-01-12,P001,Bearing,59.56,Holt-Winters
+2026-01-13,P001,Bearing,58.35,Holt-Winters
+2026-01-14,P001,Bearing,61.31,Holt-Winters
+2026-01-15,P001,Bearing,58.61,Holt-Winters
+2026-01-16,P001,Bearing,61.94,Holt-Winters
+2026-01-17,P001,Bearing,59.86,Holt-Winters
+2026-01-18,P001,Bearing,58.99,Holt-Winters
+2026-01-19,P001,Bearing,61.57,Holt-Winters
+2026-01-20,P001,Bearing,59.36,Holt-Winters
+2026-01-21,P001,Bearing,59.84,Holt-Winters
+2026-01-22,P001,Bearing,58.98,Holt-Winters
+2026-01-23,P001,Bearing,60.76,Holt-Winters
+2026-01-24,P001,Bearing,58.14,Holt-Winters
+2026-01-25,P001,Bearing,59.5,Holt-Winters
+2026-01-26,P001,Bearing,62.4,Holt-Winters
+2026-01-27,P001,Bearing,61.31,Holt-Winters
+2026-01-28,P001,Bearing,61.6,Holt-Winters
+2026-01-29,P001,Bearing,62.26,Holt-Winters
+2026-01-30,P001,Bearing,59.67,Holt-Winters
+2026-01-01,P002,Motor,27.32,Holt-Winters
+2026-01-02,P002,Motor,27.71,Holt-Winters
+2026-01-03,P002,Motor,27.31,Holt-Winters
+2026-01-04,P002,Motor,27.54,Holt-Winters
+2026-01-05,P002,Motor,28.26,Holt-Winters
+2026-01-06,P002,Motor,29.45,Holt-Winters
+2026-01-07,P002,Motor,29.3,Holt-Winters
+2026-01-08,P002,Motor,27.48,Holt-Winters
+2026-01-09,P002,Motor,28.08,Holt-Winters
+2026-01-10,P002,Motor,28.06,Holt-Winters
+2026-01-11,P002,Motor,27.32,Holt-Winters
+2026-01-12,P002,Motor,29.84,Holt-Winters
+2026-01-13,P002,Motor,28.77,Holt-Winters
+2026-01-14,P002,Motor,28.75,Holt-Winters
+2026-01-15,P002,Motor,27.89,Holt-Winters
+2026-01-16,P002,Motor,28.74,Holt-Winters
+2026-01-17,P002,Motor,28.47,Holt-Winters
+2026-01-18,P002,Motor,28.02,Holt-Winters
+2026-01-19,P002,Motor,28.58,Holt-Winters
+2026-01-20,P002,Motor,28.92,Holt-Winters
+2026-01-21,P002,Motor,28.29,Holt-Winters
+2026-01-22,P002,Motor,28.79,Holt-Winters
+2026-01-23,P002,Motor,28.45,Holt-Winters
+2026-01-24,P002,Motor,28.07,Holt-Winters
+2026-01-25,P002,Motor,28.92,Holt-Winters
+2026-01-26,P002,Motor,28.66,Holt-Winters
+2026-01-27,P002,Motor,28.8,Holt-Winters
+2026-01-28,P002,Motor,29.34,Holt-Winters
+2026-01-29,P002,Motor,29.43,Holt-Winters
+2026-01-30,P002,Motor,29.49,Holt-Winters
+2026-01-01,P003,Conveyor Belt,39.99,Holt-Winters
+2026-01-02,P003,Conveyor Belt,42.97,Holt-Winters
+2026-01-03,P003,Conveyor Belt,43.28,Holt-Winters
+2026-01-04,P003,Conveyor Belt,42.47,Holt-Winters
+2026-01-05,P003,Conveyor Belt,44.37,Holt-Winters
+2026-01-06,P003,Conveyor Belt,41.35,Holt-Winters
+2026-01-07,P003,Conveyor Belt,45.66,Holt-Winters
+2026-01-08,P003,Conveyor Belt,42.14,Holt-Winters
+2026-01-09,P003,Conveyor Belt,43.74,Holt-Winters
+2026-01-10,P003,Conveyor Belt,43.47,Holt-Winters
+2026-01-11,P003,Conveyor Belt,43.91,Holt-Winters
+2026-01-12,P003,Conveyor Belt,43.43,Holt-Winters
+2026-01-13,P003,Conveyor Belt,44.33,Holt-Winters
+2026-01-14,P003,Conveyor Belt,44.72,Holt-Winters
+2026-01-15,P003,Conveyor Belt,45.7,Holt-Winters
+2026-01-16,P003,Conveyor Belt,44.93,Holt-Winters
+2026-01-17,P003,Conveyor Belt,44.2,Holt-Winters
+2026-01-18,P003,Conveyor Belt,43.01,Holt-Winters
+2026-01-19,P003,Conveyor Belt,44.95,Holt-Winters
+2026-01-20,P003,Conveyor Belt,46.62,Holt-Winters
+2026-01-21,P003,Conveyor Belt,43.08,Holt-Winters
+2026-01-22,P003,Conveyor Belt,47.06,Holt-Winters
+2026-01-23,P003,Conveyor Belt,46.52,Holt-Winters
+2026-01-24,P003,Conveyor Belt,45.7,Holt-Winters
+2026-01-25,P003,Conveyor Belt,45.88,Holt-Winters
+2026-01-26,P003,Conveyor Belt,44.7,Holt-Winters
+2026-01-27,P003,Conveyor Belt,45.88,Holt-Winters
+2026-01-28,P003,Conveyor Belt,45.74,Holt-Winters
+2026-01-29,P003,Conveyor Belt,47.0,Holt-Winters
+2026-01-30,P003,Conveyor Belt,46.3,Holt-Winters
+2026-01-01,P004,Hydraulic Pump,21.76,Holt-Winters
+2026-01-02,P004,Hydraulic Pump,21.59,Holt-Winters
+2026-01-03,P004,Hydraulic Pump,21.45,Holt-Winters
+2026-01-04,P004,Hydraulic Pump,21.44,Holt-Winters
+2026-01-05,P004,Hydraulic Pump,21.34,Holt-Winters
+2026-01-06,P004,Hydraulic Pump,22.33,Holt-Winters
+2026-01-07,P004,Hydraulic Pump,21.15,Holt-Winters
+2026-01-08,P004,Hydraulic Pump,21.47,Holt-Winters
+2026-01-09,P004,Hydraulic Pump,21.96,Holt-Winters
+2026-01-10,P004,Hydraulic Pump,22.4,Holt-Winters
+2026-01-11,P004,Hydraulic Pump,21.39,Holt-Winters
+2026-01-12,P004,Hydraulic Pump,22.76,Holt-Winters
+2026-01-13,P004,Hydraulic Pump,21.83,Holt-Winters
+2026-01-14,P004,Hydraulic Pump,22.02,Holt-Winters
+2026-01-15,P004,Hydraulic Pump,21.97,Holt-Winters
+2026-01-16,P004,Hydraulic Pump,22.54,Holt-Winters
+2026-01-17,P004,Hydraulic Pump,22.28,Holt-Winters
+2026-01-18,P004,Hydraulic Pump,22.68,Holt-Winters
+2026-01-19,P004,Hydraulic Pump,22.17,Holt-Winters
+2026-01-20,P004,Hydraulic Pump,22.18,Holt-Winters
+2026-01-21,P004,Hydraulic Pump,22.6,Holt-Winters
+2026-01-22,P004,Hydraulic Pump,22.67,Holt-Winters
+2026-01-23,P004,Hydraulic Pump,22.38,Holt-Winters
+2026-01-24,P004,Hydraulic Pump,22.89,Holt-Winters
+2026-01-25,P004,Hydraulic Pump,21.92,Holt-Winters
+2026-01-26,P004,Hydraulic Pump,22.38,Holt-Winters
+2026-01-27,P004,Hydraulic Pump,22.61,Holt-Winters
+2026-01-28,P004,Hydraulic Pump,23.0,Holt-Winters
+2026-01-29,P004,Hydraulic Pump,22.35,Holt-Winters
+2026-01-30,P004,Hydraulic Pump,22.9,Holt-Winters
+2026-01-01,P005,Gearbox,16.78,Holt-Winters
+2026-01-02,P005,Gearbox,17.34,Holt-Winters
+2026-01-03,P005,Gearbox,17.4,Holt-Winters
+2026-01-04,P005,Gearbox,17.05,Holt-Winters
+2026-01-05,P005,Gearbox,16.98,Holt-Winters
+2026-01-06,P005,Gearbox,17.04,Holt-Winters
+2026-01-07,P005,Gearbox,17.31,Holt-Winters
+2026-01-08,P005,Gearbox,16.91,Holt-Winters
+2026-01-09,P005,Gearbox,17.48,Holt-Winters
+2026-01-10,P005,Gearbox,17.24,Holt-Winters
+2026-01-11,P005,Gearbox,17.64,Holt-Winters
+2026-01-12,P005,Gearbox,17.16,Holt-Winters
+2026-01-13,P005,Gearbox,17.09,Holt-Winters
+2026-01-14,P005,Gearbox,16.9,Holt-Winters
+2026-01-15,P005,Gearbox,17.67,Holt-Winters
+2026-01-16,P005,Gearbox,17.36,Holt-Winters
+2026-01-17,P005,Gearbox,17.5,Holt-Winters
+2026-01-18,P005,Gearbox,16.86,Holt-Winters
+2026-01-19,P005,Gearbox,17.67,Holt-Winters
+2026-01-20,P005,Gearbox,17.11,Holt-Winters
+2026-01-21,P005,Gearbox,17.41,Holt-Winters
+2026-01-22,P005,Gearbox,17.35,Holt-Winters
+2026-01-23,P005,Gearbox,17.64,Holt-Winters
+2026-01-24,P005,Gearbox,17.5,Holt-Winters
+2026-01-25,P005,Gearbox,17.08,Holt-Winters
+2026-01-26,P005,Gearbox,17.42,Holt-Winters
+2026-01-27,P005,Gearbox,17.68,Holt-Winters
+2026-01-28,P005,Gearbox,17.82,Holt-Winters
+2026-01-29,P005,Gearbox,17.91,Holt-Winters
+2026-01-30,P005,Gearbox,17.49,Holt-Winters
+2026-01-01,P006,Steel Plate,102.03,Holt-Winters
+2026-01-02,P006,Steel Plate,109.26,Holt-Winters
+2026-01-03,P006,Steel Plate,114.75,Holt-Winters
+2026-01-04,P006,Steel Plate,112.16,Holt-Winters
+2026-01-05,P006,Steel Plate,109.53,Holt-Winters
+2026-01-06,P006,Steel Plate,105.35,Holt-Winters
+2026-01-07,P006,Steel Plate,108.97,Holt-Winters
+2026-01-08,P006,Steel Plate,111.38,Holt-Winters
+2026-01-09,P006,Steel Plate,110.49,Holt-Winters
+2026-01-10,P006,Steel Plate,104.9,Holt-Winters
+2026-01-11,P006,Steel Plate,106.27,Holt-Winters
+2026-01-12,P006,Steel Plate,112.3,Holt-Winters
+2026-01-13,P006,Steel Plate,107.59,Holt-Winters
+2026-01-14,P006,Steel Plate,108.37,Holt-Winters
+2026-01-15,P006,Steel Plate,108.87,Holt-Winters
+2026-01-16,P006,Steel Plate,114.78,Holt-Winters
+2026-01-17,P006,Steel Plate,109.27,Holt-Winters
+2026-01-18,P006,Steel Plate,105.48,Holt-Winters
+2026-01-19,P006,Steel Plate,109.47,Holt-Winters
+2026-01-20,P006,Steel Plate,112.34,Holt-Winters
+2026-01-21,P006,Steel Plate,113.33,Holt-Winters
+2026-01-22,P006,Steel Plate,109.52,Holt-Winters
+2026-01-23,P006,Steel Plate,112.11,Holt-Winters
+2026-01-24,P006,Steel Plate,115.21,Holt-Winters
+2026-01-25,P006,Steel Plate,115.04,Holt-Winters
+2026-01-26,P006,Steel Plate,108.35,Holt-Winters
+2026-01-27,P006,Steel Plate,108.7,Holt-Winters
+2026-01-28,P006,Steel Plate,112.85,Holt-Winters
+2026-01-29,P006,Steel Plate,110.6,Holt-Winters
+2026-01-30,P006,Steel Plate,112.59,Holt-Winters
+2026-01-01,P007,Control Panel,19.29,Moving Average
+2026-01-02,P007,Control Panel,19.29,Moving Average
+2026-01-03,P007,Control Panel,19.29,Moving Average
+2026-01-04,P007,Control Panel,19.29,Moving Average
+2026-01-05,P007,Control Panel,19.29,Moving Average
+2026-01-06,P007,Control Panel,19.29,Moving Average
+2026-01-07,P007,Control Panel,19.29,Moving Average
+2026-01-08,P007,Control Panel,19.29,Moving Average
+2026-01-09,P007,Control Panel,19.29,Moving Average
+2026-01-10,P007,Control Panel,19.29,Moving Average
+2026-01-11,P007,Control Panel,19.29,Moving Average
+2026-01-12,P007,Control Panel,19.29,Moving Average
+2026-01-13,P007,Control Panel,19.29,Moving Average
+2026-01-14,P007,Control Panel,19.29,Moving Average
+2026-01-15,P007,Control Panel,19.29,Moving Average
+2026-01-16,P007,Control Panel,19.29,Moving Average
+2026-01-17,P007,Control Panel,19.29,Moving Average
+2026-01-18,P007,Control Panel,19.29,Moving Average
+2026-01-19,P007,Control Panel,19.29,Moving Average
+2026-01-20,P007,Control Panel,19.29,Moving Average
+2026-01-21,P007,Control Panel,19.29,Moving Average
+2026-01-22,P007,Control Panel,19.29,Moving Average
+2026-01-23,P007,Control Panel,19.29,Moving Average
+2026-01-24,P007,Control Panel,19.29,Moving Average
+2026-01-25,P007,Control Panel,19.29,Moving Average
+2026-01-26,P007,Control Panel,19.29,Moving Average
+2026-01-27,P007,Control Panel,19.29,Moving Average
+2026-01-28,P007,Control Panel,19.29,Moving Average
+2026-01-29,P007,Control Panel,19.29,Moving Average
+2026-01-30,P007,Control Panel,19.29,Moving Average
+2026-01-01,P008,Temperature Sensor,63.57,Moving Average
+2026-01-02,P008,Temperature Sensor,63.57,Moving Average
+2026-01-03,P008,Temperature Sensor,63.57,Moving Average
+2026-01-04,P008,Temperature Sensor,63.57,Moving Average
+2026-01-05,P008,Temperature Sensor,63.57,Moving Average
+2026-01-06,P008,Temperature Sensor,63.57,Moving Average
+2026-01-07,P008,Temperature Sensor,63.57,Moving Average
+2026-01-08,P008,Temperature Sensor,63.57,Moving Average
+2026-01-09,P008,Temperature Sensor,63.57,Moving Average
+2026-01-10,P008,Temperature Sensor,63.57,Moving Average
+2026-01-11,P008,Temperature Sensor,63.57,Moving Average
+2026-01-12,P008,Temperature Sensor,63.57,Moving Average
+2026-01-13,P008,Temperature Sensor,63.57,Moving Average
+2026-01-14,P008,Temperature Sensor,63.57,Moving Average
+2026-01-15,P008,Temperature Sensor,63.57,Moving Average
+2026-01-16,P008,Temperature Sensor,63.57,Moving Average
+2026-01-17,P008,Temperature Sensor,63.57,Moving Average
+2026-01-18,P008,Temperature Sensor,63.57,Moving Average
+2026-01-19,P008,Temperature Sensor,63.57,Moving Average
+2026-01-20,P008,Temperature Sensor,63.57,Moving Average
+2026-01-21,P008,Temperature Sensor,63.57,Moving Average
+2026-01-22,P008,Temperature Sensor,63.57,Moving Average
+2026-01-23,P008,Temperature Sensor,63.57,Moving Average
+2026-01-24,P008,Temperature Sensor,63.57,Moving Average
+2026-01-25,P008,Temperature Sensor,63.57,Moving Average
+2026-01-26,P008,Temperature Sensor,63.57,Moving Average
+2026-01-27,P008,Temperature Sensor,63.57,Moving Average
+2026-01-28,P008,Temperature Sensor,63.57,Moving Average
+2026-01-29,P008,Temperature Sensor,63.57,Moving Average
+2026-01-30,P008,Temperature Sensor,63.57,Moving Average

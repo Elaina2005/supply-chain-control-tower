@@ -1,0 +1,9 @@
+Product_ID,Product_Name,Average_Daily_Demand,Demand_Std_Dev,Average_Lead_Time,Current_Inventory,Forecast_30_Day_Demand,Safety_Stock,Reorder_Point,Annual_Demand,Average_Unit_Cost,Holding_Cost,EOQ,Inventory_Gap,Inventory_Status,Recommended_Order_Qty
+P006,Steel Plate,104.75,19.9,8.58,843,3301.86,96.17,995.05,38232.63,300.9,60.18,1127.21,-152.05,Reorder Required,1127
+P001,Bearing,54.2,10.05,8.58,964,1789.43,48.58,513.8,19784.4,500.29,100.06,628.86,450.2,Healthy,0
+P008,Temperature Sensor,63.71,12.36,8.51,769,1907.1,59.47,601.41,23254.64,800.82,160.16,538.87,167.59,Healthy,0
+P003,Conveyor Belt,38.76,7.2,8.35,688,1333.1,34.34,358.12,14148.12,1194.5,238.9,344.16,329.88,Healthy,0
+P004,Hydraulic Pump,18.58,3.22,8.42,548,664.41,15.43,171.86,6782.21,8005.8,1601.16,92.04,376.14,Excess Inventory,0
+P002,Motor,23.7,4.2,8.44,594,854.05,20.12,220.19,8651.65,4987.3,997.46,131.71,373.81,Excess Inventory,0
+P005,Gearbox,13.63,2.56,8.38,298,519.79,12.22,126.47,4976.18,10008.15,2001.63,70.51,171.53,Excess Inventory,0
+P007,Control Panel,15.73,2.85,8.5,625,578.7,13.72,147.34,5740.14,15034.19,3006.84,61.79,477.66,Excess Inventory,0

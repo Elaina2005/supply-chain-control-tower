@@ -1,39 +1,30 @@
-# =========================
 # Virtual Environment
-# =========================
 venv/
 env/
+.venv/
 
-# =========================
 # Python
-# =========================
 __pycache__/
 *.py[cod]
 *$py.class
 
-# =========================
-# Jupyter Notebook
-# =========================
-.ipynb_checkpoints/
-
-# =========================
 # Environment Variables
-# =========================
 .env
 
-# =========================
-# VS Code
-# =========================
+# IDE
 .vscode/
+.idea/
 
-# =========================
-# Operating System
-# =========================
+# OS Files
 .DS_Store
 Thumbs.db
 
-# =========================
-# Temporary Files
-# =========================
+# Streamlit
+.streamlit/secrets.toml
+
+# Python Cache
+.pytest_cache/
+.mypy_cache/
+
+# Large Generated Files
 *.log
-*.tmp

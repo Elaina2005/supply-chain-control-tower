@@ -1,0 +1,9 @@
+Product_ID,Product_Name,Moving_Average_MAE,Moving_Average_RMSE,Moving_Average_MAPE,Holt_Winters_MAE,Holt_Winters_RMSE,Holt_Winters_MAPE,Best_Model,Best_MAE,Best_RMSE,Best_MAPE
+P001,Bearing,6.99,9.19,13.58,6.46,8.38,12.75,Holt-Winters,6.46,8.38,12.75
+P002,Motor,2.17,2.74,8.44,1.76,2.47,7.02,Holt-Winters,1.76,2.47,7.02
+P003,Conveyor Belt,5.7,7.0,14.65,5.85,6.91,14.25,Holt-Winters,5.85,6.91,14.25
+P004,Hydraulic Pump,1.67,2.14,7.95,1.55,2.03,7.38,Holt-Winters,1.55,2.03,7.38
+P005,Gearbox,1.03,1.34,6.34,1.04,1.32,6.21,Holt-Winters,1.04,1.32,6.21
+P006,Steel Plate,12.6,15.58,12.22,12.63,15.17,12.46,Holt-Winters,12.63,15.17,12.46
+P007,Control Panel,1.76,2.33,9.09,2.62,3.13,12.95,Moving Average,1.76,2.33,9.09
+P008,Temperature Sensor,8.25,10.43,14.35,8.69,10.89,15.68,Moving Average,8.25,10.43,14.35
